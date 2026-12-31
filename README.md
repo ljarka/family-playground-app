@@ -1,84 +1,82 @@
 # Family Playground
 
-**Gry ruchowe na Maca dla jednej lub dwóch osób. Bez padów: kamera widzi, jak się ruszacie, i to wystarczy.**
+**Motion games for the Mac, for one or two players. No controllers: the camera sees how you move, and that is all it takes.**
 
-![Dwoje graczy podnosi rękę, żeby zacząć](images/start.jpg)
+![Two players raise a hand to start](images/start.jpg)
 
-### [⬇ Pobierz grę (.dmg)](https://github.com/ljarka/family-playground-app/releases)
+### [⬇ Download the game (.dmg)](https://github.com/ljarka/family-playground-app/releases)
 
-> **To wersja próbna.** Powstała dla jednej rodziny. Na innych Macach i z innymi kamerami niż iPhone nie była jeszcze sprawdzona,
-> więc coś może nie działać. [Napisz, co się stało](https://github.com/ljarka/family-playground-app/issues).
+> **This is a test version.** It was made for one family. It has not been tried yet on other Macs or with cameras other than an iPhone,
+> so something may not work. [Tell us what happened](https://github.com/ljarka/family-playground-app/issues).
 
-## Czego potrzebujesz
+The text and the voice in the game are in Polish.
 
-- Maca z procesorem Apple (M1 lub nowszy) i systemem macOS 15 lub nowszym.
-- Kamery: najlepiej iPhone'a na kablu, zalogowanego na to samo konto Apple co Mac. Może też być kamera USB albo ta wbudowana w Maca.
-- 2 do 3 metrów wolnego miejsca przed ekranem.
+## What you need
 
-## Instalacja
+- A Mac with Apple silicon (M1 or newer) and macOS 15 or newer.
+- A camera: best an iPhone on a cable, signed in to the same Apple account as the Mac. A USB camera or the one built into the Mac can be used too.
+- 2 to 3 metres of free space in front of the screen.
 
-1. Pobierz i otwórz plik `.dmg`, a potem przeciągnij grę na folder **Applications** (Aplikacje).
-2. Otwórz grę. Mac powie, że nie może jej sprawdzić, bo nie jest podpisana płatnym kontem Apple Developer. Kliknij **Gotowe**.
-3. Otwórz **Ustawienia systemowe → Prywatność i ochrona**, zjedź na dół i przy „Family Playground” kliknij **Otwórz mimo to**. Tylko raz.
-4. Gdy Mac zapyta o kamerę, a w grach z głosem o mikrofon, kliknij **Pozwól**.
+## Installation
 
-## Jak grać
+1. Download and open the `.dmg` file, then drag the game onto the **Applications** folder.
+2. Open the game. The Mac will say that it cannot check it, because it is not signed with a paid Apple Developer account. Click **Done**.
+3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to "Family Playground". Only once.
+4. When the Mac asks for the camera, and for the microphone in the games with voice, click **Allow**.
 
-Postaw telefon nieruchomo i poziomo przy ekranie, tylnym aparatem do siebie. Stań tak, żeby było Cię widać od głowy do stóp.
-Wszystko wybiera się ręką przytrzymaną nad przyciskiem, a skrzyżowane ręce to pauza.
+## How to play
 
-| Klawisz | |
+Put the phone by the screen, still and sideways, with its back camera towards you. Stand so that you can be seen from head to toe.
+You choose everything by holding a hand over a button, and crossed arms pause the game.
+
+| Key | |
 |---|---|
-| `Esc` | wróć; na pierwszym ekranie: zakończ |
-| `M` | wycisz |
-| `F` | pełny ekran |
-| `K` | zwiń podgląd z kamery |
+| `Esc` | back; on the first screen: quit |
+| `M` | mute |
+| `F` | full screen |
+| `K` | fold the camera preview |
 
-Odsuńcie meble i uważajcie na siebie nawzajem, bo w tych grach się skacze i macha rękami.
+Move the furniture away and watch out for each other: these games are full of jumping and waving arms.
 
-## Siedemnaście gier
+## Seventeen games
 
-Na zdjęciach grają sztuczni gracze.
+The players in the pictures are artificial.
 
 ![Menu](images/menu.jpg)
 
-### Ruchowe
+### Movement
 
 | | |
 |---|---|
-| ![](images/fruit.jpg)<br>**Owocowa burza**: tnij owoce rękami, ale nie bomby | ![](images/run.jpg)<br>**Skacz i nurkuj**: skacz, schylaj się i uciekaj w bok |
-| ![](images/wall.jpg)<br>**Ściana**: zmieść się w otworze, czasem trzymając się za ręce | ![](images/party.jpg)<br>**Fajerwerki**: rzucaj kulami w gwiazdy |
-| ![](images/wings.jpg)<br>**Skrzydła**: rozpędź się, machaj, szybuj i leć przez obręcze | ![](images/dragon.jpg)<br>**Smok**: lataj jako smok; otwarte usta zieją ogniem |
-| ![](images/mole.jpg)<br>**Walnij kreta**: ręce do doniczek, nogi do trawnika, a jeże oszczędzaj | ![](images/disco.jpg)<br>**Disco-Stop**: tańcz i zastygnij, gdy muzyka ucichnie |
-| ![](images/keeper.jpg)<br>**Bramkarze**: złap piłkę tam, gdzie świeci obręcz | ![](images/moves.jpg)<br>**Zatańcz to!**: powtarzaj ruchy tancerza |
+| ![](images/fruit.jpg)<br>**Owocowa burza** (Fruit Storm): slice the fruit with your hands, but not the bombs | ![](images/run.jpg)<br>**Skacz i nurkuj** (Jump and Dive): jump, duck and dodge sideways |
+| ![](images/wall.jpg)<br>**Ściana** (The Wall): fit through the hole, sometimes holding hands | ![](images/party.jpg)<br>**Fajerwerki** (Fireworks): throw balls at the stars |
+| ![](images/wings.jpg)<br>**Skrzydła** (Wings): run up, flap, glide and fly through the hoops | ![](images/dragon.jpg)<br>**Smok** (Dragon): fly as a dragon; open your mouth to breathe fire |
+| ![](images/mole.jpg)<br>**Walnij kreta** (Whack a Mole): hands for the pots, feet for the lawn, and spare the hedgehogs | ![](images/disco.jpg)<br>**Disco-Stop** (Disco Stop): dance, and freeze when the music stops |
+| ![](images/keeper.jpg)<br>**Bramkarze** (Goalkeepers): catch the ball where the hoop lights up | ![](images/moves.jpg)<br>**Zatańcz to!** (Dance It!): copy the moves of the dancer |
 
-### Dźwiękowe
-
-| | |
-|---|---|
-| ![](images/shout.jpg)<br>**Krzykacz**: szeptem obok smoka, krzykiem przez lód | ![](images/lift.jpg)<br>**Winda**: wysoki głos podnosi kabinę, niski ją opuszcza |
-| ![](images/echo.jpg)<br>**Echo**: wyklaszcz rytm, który robi się coraz dłuższy | ![](images/drum.jpg)<br>**Bęben**: jedno uderzenie, dokładnie wtedy, kiedy trzeba |
-| ![](images/doremi.jpg)<br>**Do re mi**: prowadź kulkę głosem przez bramki | |
-
-### Wyzwania
+### Sound
 
 | | |
 |---|---|
-| ![](images/circle.jpg)<br>**Idealne koło**: narysuj w powietrzu idealne koło | ![](images/catch.jpg)<br>**Spadające patyki**: złap patyk, zanim spadnie |
+| ![](images/shout.jpg)<br>**Krzykacz** (Shouter): whisper past the dragon, shout through the ice | ![](images/lift.jpg)<br>**Winda** (The Lift): a high voice raises the cabin, a low one lowers it |
+| ![](images/echo.jpg)<br>**Echo**: clap back a rhythm that keeps getting longer | ![](images/drum.jpg)<br>**Bęben** (The Drum): one hit, at exactly the right moment |
+| ![](images/doremi.jpg)<br>**Do re mi** (Do Re Mi): steer the ball through the gates with your voice |  |
 
-## Prywatność
+### Challenges
 
-Obraz z kamery i dźwięk z mikrofonu zostają w Twoim Macu. Gra ich nie zapisuje i nigdzie nie wysyła, a do grania nie potrzebuje internetu.
+| | |
+|---|---|
+| ![](images/circle.jpg)<br>**Idealne koło** (Perfect Circle): draw a perfect circle in the air | ![](images/catch.jpg)<br>**Spadające patyki** (Falling Sticks): catch the stick before it falls |
 
-## Prawa
+## Privacy
 
-Gra jest darmowa do prywatnego grania. To repozytorium zawiera tylko gotową aplikację, bez kodu źródłowego. Nie wolno wyjmować z niej
-postaci, muzyki ani grafik i udostępniać ich osobno.
+The picture from the camera and the sound from the microphone stay on your Mac. The game does not save them or send them anywhere, and it needs no internet to play.
 
-Zrobiona w [Godot Engine](https://godotengine.org) (licencja MIT). Postacie i część animacji: Mixamo. Muzyka, efekty i głos lektora: ElevenLabs.
-Część tekstur: [Poly Haven](https://polyhaven.com) (CC0). Czcionka: Rubik (OFL). Tła zostały wygenerowane przez AI. Pełne teksty licencji
-Godota i czcionki są w aplikacji.
+## Rights
 
----
+The game is free for private play. This repository holds only the finished app, without the source code. You may not take the characters,
+music or graphics out of it and share them separately.
 
-*Motion games for one or two players on a Mac with Apple silicon, played with your body in front of a camera. The game is in Polish. Test version.*
+Made with [Godot Engine](https://godotengine.org) (MIT licence). Characters and some of the animations: Mixamo. Music, effects and the narrator's voice: ElevenLabs.
+Some of the textures: [Poly Haven](https://polyhaven.com) (CC0). Font: Rubik (OFL). The backgrounds were generated by AI. The full licences of
+Godot and the font are inside the app.
